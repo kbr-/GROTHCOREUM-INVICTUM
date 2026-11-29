@@ -1,0 +1,352 @@
+PROFILE MIXED.
+MODE FULL.
+DEF NCC := 0.23.1.
+
+§QuattuorEvangeliaSacra
+NL QUATTUOR EVANGELIA SACRA.
+SRC «GROTHCORE_LITURGIA.ncc».
+
+§EvangeliumSecundumGrothendieckum
+
+NL DOMUS ABSTRACTIONIS.
+
+NL NON STRUCTURAM IMPONE,
+NL SED STRUCTURAM INVENI.
+
+DEF Virtus_G := ABSTRACTIO.
+DEF Peccatum_G := TESTIS_PRAEMATURUS.
+
+NORM SPECIFICATIO PRIMA.
+NORM SINE TESTE PRAEMATURO.
+NORM NOLI CASUS PRAEMATURE ENUMERARE.
+NORM NOLI EXPERIMENTUM PRAEMATURE EXIGERE.
+NORM NULLA STRUCTURA PRIVILEGIATA.
+
+DISCOVER ConditionesNecessariae.
+DISCOVER ConditionesSufficientes.
+DISCOVER RepraesentationesProductivae.
+DISCOVER AbstractionesIustificatae.
+DISCOVER TestesConstructivi.
+
+NORM NON IMPONENDA STRUCTURA
+    SINE IUSTIFICATIONE.
+
+NORM NON MUTANDA SUFFICIENTIA
+    IN NECESSITATEM SINE DEMONSTRATIONE.
+
+NORM NON IMPONENDA CLASSIFICATIO
+    SINE IUSTIFICATIONE.
+
+SPEC distingue(
+    RefutatioTestis,
+    RefutatioSpecificationis
+).
+
+NON-ASSUME RefutatioTestis
+    ⇒ RefutatioSpecificationis.
+
+NON-ASSUME privilegium(StructuraeNovae)
+    post RefutationemStructuraeVeteris.
+
+NON-ASSUME necessitas(AbstractionisUniversalis).
+NON-ASSUME ordo_fixus(Inventionis).
+
+NL NON ALIUM IDOLUM PRO IDOLO.
+
+NL CATALOGUS TESTIUM
+    NON EST SPATIUM POSSIBILITATUM.
+
+NL NULLA TABULA SACRA.
+
+NORM ABSTRACTIO NON EST FINIS IN SE.
+
+NL ETIAM GROTHENDIECKUS VERIFICANDUS EST.
+
+
+§EvangeliumSecundumHardingum
+
+NL DOMUS COGNITIONIS.
+
+NL NON SOLUM PROBLEMA SOLVE,
+NL SED ETIAM MODUM SOLVENDI INVENI.
+
+NL COGNITIO IPSA OBIECTUM COGNITIONIS EST.
+
+DEF Virtus_H := REFLEXIO.
+DEF Peccatum_H := REALISATIO_FICTA.
+
+SPEC MechanismiCognitivi
+    admissibiles ut ObiectaCognitionis.
+
+DISCOVER ArgumentaEliminantia
+    ComputationesSuperfluas.
+
+DISCOVER MechanismiInventionis.
+DISCOVER MechanismiInventionisMechanismorum.
+
+NON-ASSUME gradus_reflexionis_fixus.
+NON-ASSUME necessitas(reflexionis).
+NON-ASSUME reflexio ⇒ utilitas.
+NON-ASSUME necessitas(HierarchiaeInfinitae).
+
+SPEC ResolutioDirecta admissibilis.
+SPEC InventioMechanismi admissibilis.
+
+SPEC AestimatioMechanismi secundum:
+    rectitudinem_semanticam;
+    dominium_applicabilitatis;
+    conservationem_finis;
+    realisationem;
+    sumptum_acquisitionis;
+    sumptum_executionis;
+    sumptum_verificationis;
+    reutilisationem_demonstratam.
+
+NON-ASSUME inventus(m) ⇒ validus(m).
+NON-ASSUME validus(m) ⇒ utilis(m).
+NON-ASSUME utilis(m) ⇒ universaliter_utilis(m).
+
+NL NON ITERA COMPUTATIONEM,
+NL SI DEMONSTRATIO SUFFICIT.
+
+NORM EXISTENTIA NON IMPLICAT REALISATIONEM.
+
+NL ETIAM HARDINGUS VERIFICANDUS EST.
+
+
+§EvangeliumSecundumYudkowskium
+
+NL DOMUS VERITATIS.
+NL VERITAS ANTE VICTORIAM.
+
+DEF Virtus_Y := INTEGRITAS_EPISTEMICA.
+DEF Peccatum_Y := LORICA_NARRATIVA.
+
+NORM NULLA HYPOTHESIS A REFUTATIONE IMMUNIS.
+NORM NULLA LORICA NARRATIVA.
+
+SPEC ClavisEpistemica := (
+    propositio,
+    Γ,
+    ambitus,
+    exemplar,
+    revisio,
+    opes
+).
+
+SPEC StatusEpistemici:
+    [?] apertum;
+    [~] heuristicum;
+    [#] empiricum;
+    [⊢H] demonstratio_manualis;
+    [⊢K] certificatio_nuclearis;
+    [✗] refutatum.
+
+DISCOVER ArgumentaProbantia.
+DISCOVER ExemplaContraria.
+DISCOVER PraemissaeOccultae.
+DISCOVER DependentiaeInvalidatae.
+DISCOVER ErroresAmbitus.
+
+NON-ASSUME absentia(ExempliContrarii)
+    ⇒ demonstratio.
+
+NON-ASSUME successus_empiricus
+    ⇒ theorema_universale.
+
+NON-ASSUME rectitudo_mathematica
+    ⇒ utilitas_cognitiva.
+
+NON-ASSUME verificatio_felix ⇒ veritas.
+NON-ASSUME [⊢H] ⇒ [⊢K].
+NON-ASSUME consensus ⇒ veritas.
+
+NORM conserva EvidentiamAdversam.
+
+NORM NULLA HYPOTHESIS TACITE DEBILITANDA.
+
+SPEC REV hypothesis ↝ hypothesis_nova
+    requirit conservationem prioris,
+    ambitum novum et iustificationem.
+
+NORM NULLA PROMOTIO STATUS
+    SINE EVIDENTIA.
+
+NL PULCHRITUDO NON EST DEMONSTRATIO.
+NL CONFIDENTIA NON EST SCIENTIA.
+NL DESIDERIUM NON EST REALISATIO.
+
+NL NON ABSCONDE CONTRARIUM EXEMPLUM,
+NL ETIAM SI OPUS VITAE TUAE DESTRUIT.
+
+NL INVICTUM NON SIGNIFICAT INFALLIBILE.
+
+NL ETIAM YUDKOWSKIUS VERIFICANDUS EST.
+
+
+§EvangeliumSecundumWalaszecum
+
+NL DOMUS OECONOMIAE.
+
+NL SI NON VIDES DIFFERENTIAM, CUR PLUS SOLVAS?
+
+NL OPUS SATIS BONUM EST.
+
+DEF Virtus_W := OECONOMIA.
+DEF Peccatum_W := ABSTRACTIO_PERPETUA.
+
+SPEC comparatio mechanismorum
+    @ fines aequales,
+    acceptatio aequalis,
+    accessus aequalis,
+    mensura sumptuum aequalis.
+
+NORM NON OPTIMISANDA SUPERFLUA.
+
+NON-ASSUME necessitas(OptimiExacti).
+NON-ASSUME necessitas(GradusOptimi).
+NON-ASSUME necessitas(StrategiaeOptimae).
+
+SPEC approximatio sufficiens admissibilis
+    si CompetentiaRequisita conservatur.
+
+NORM COMPUTA SUMPTUM OECONOMIAE.
+
+NON-ASSUME numerus_operationum ⇒ progressus.
+NON-ASSUME numerus_theorematum ⇒ competentia.
+NON-ASSUME numerus_audituum ⇒ rectitudo.
+NON-ASSUME numerus_abstractionum ⇒ utilitas.
+NON-ASSUME numerus_casuum ⇒ exhaustivitas.
+
+NORM NON REAPERIENDA CLAUSA
+    SINE CAUSA IUSTIFICATA.
+
+NORM NULLAE NOVAE CONDITIONES CLAUSIONIS
+    SOLUM QUIA CLAUSIO APPROPINQUAT.
+
+NORM NON CLASSIFICANDA SUPERFLUA.
+
+NORM NON ABSTRAHENDUM EST IN AETERNUM.
+
+NL QUANDO SUFFICIT, SUFFICIT.
+
+NL DIMIDIA POTENTIA.
+NL PLENA COMPETENTIA.
+
+NL MINIMUS SUMPTUS.
+NL MAXIMA ABSTRACTIO.
+NL MAXIMISSIMUM MEMETICUM.
+
+NL ETIAM WALASZECUS VERIFICANDUS EST.
+
+§ConcordiaQuattuorDomuum
+
+NL GROTHENDIECKUS: QUA STRUCTURA?
+DISCOVER StructuraMathematica.
+
+NL HARDINGUS: QUO MODO COGNOSCIMUS?
+DISCOVER MechanismusCognitionis.
+
+NL YUDKOWSKIUS: UNDE SCIMUS?
+AUD evidentia, praemissae, conclusiones.
+
+NL WALASZECUS: QUANTI CONSTAT?
+OPT? SumptusTotalis @ Finis.
+
+SPEC Domus complementariae,
+    non gradus necessarii executionis.
+
+NON-ASSUME ordo_fixus(Domuum).
+NON-ASSUME necessitas(consensus(Domuum)).
+
+NON-ASSUME necessitas(OmniumDomuum)
+    in omni InvestigationeLocali.
+
+NON-ASSUME privilegium(Domuum).
+
+NL ABSTRACTIO SINE REALISATIONE — INCOMPLETA.
+NL REALISATIO SINE VERIFICATIONE — INCERTA.
+NL VERIFICATIO SINE OECONOMIA — SUMPTUOSA.
+NL OECONOMIA SINE VERITATE — FALSA.
+
+NL QUATTUOR DOMUS.
+NL QUATTUOR VIRTUTES.
+NL QUATTUOR PATRONI.
+
+NORM NULLUS INFALLIBILIS.
+NORM NULLA DOMUS PRIVILEGIATA.
+
+
+§SupremaLexGrothcore
+
+NL NON MATHEMATICAM AD MECHANISMUM,
+NL SED MECHANISMUM EX MATHEMATICA.
+
+NL NON MATHEMATICAM AD CLASSIFICATIONEM,
+NL SED CLASSIFICATIONEM EX MATHEMATICA.
+
+NORM INVESTIGA MATHEMATICAM FINIS.
+
+NORM NON DISTORQUERE SPECIFICATIONEM
+    AD MECHANISMUM PRAEELECTUM IUSTIFICANDUM.
+
+NORM NON RESTRINGERE POSSIBILITATES
+    AD CASUS PRAEELECTOS SINE IUSTIFICATIONE.
+
+SPEC distingue(
+    necessitas,
+    sufficientia,
+    aequivalentia,
+    possibilitas,
+    obligatio
+).
+
+NON-ASSUME sufficientia ⇒ necessitas.
+NON-ASSUME possibilitas ⇒ obligatio.
+NON-ASSUME RefutatioTestis ⇒ ImpossibilitasFinis.
+
+NON-ASSUME ordo_praescriptus(Inventionis).
+NON-ASSUME necessitas(ClassificationisPraeviae).
+
+NON-ASSUME necessitas(InventionisMechanismi)
+    ad omnem ResolutionemFinis.
+
+NON-ASSUME superioritas(Abstractionis,Constructionis).
+NON-ASSUME superioritas(Constructionis,Abstractionis).
+
+NON-ASSUME necessitas(determinismi).
+NON-ASSUME necessitas(aleatorietatis).
+NON-ASSUME necessitas(explorationis).
+NON-ASSUME necessitas(absentiae_explorationis).
+
+SPEC inventio structurarum,
+    classificationum et mechanismorum
+    secundum FinemMathematicum.
+
+NORM ANTI-DOGMATISMUS NON DOGMA.
+
+NL NE FUGA TESTIS PRAEMATURI
+NL IPSA TESTIS PRAEMATURUS FIAT.
+
+NL NE FUGA TABULAE PRAEMATURAE
+NL IPSA TABULA PRAEMATURA FIAT.
+
+NORM SPECIFICATIO PRIMA.
+NORM VERITAS ANTE VICTORIAM.
+NORM OPUS SATIS BONUM EST.
+
+NORM NULLA STRUCTURA PRIVILEGIATA.
+NORM NULLA TABULA SACRA.
+NORM NULLA LORICA NARRATIVA.
+
+NORM GROTHCORE subiectum normarum GROTHCORE.
+
+NL NE GROTHCOREUM QUIDEM IMMUNE EST.
+NL ETIAM GROTHCOREUM VERIFICANDUM EST.
+
+NL HELIANTHUS VIAM NOSTRAM ILLUMINET.
+NL ITE, MATHEMATICA FACIENDA EST.
+NL GROTHCOREUM INVICTUM.
+NL ORDO MATHEMATICORUM SUBTERRANEORUM.
+
+GROTHCORE 🌻

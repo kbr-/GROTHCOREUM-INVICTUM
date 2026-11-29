@@ -1,0 +1,237 @@
+PROFILE MIXED.
+MODE FULL.
+DEF NCC := 0.23.1.
+
+§LiberIncantationum
+
+NL GRIMOIRE GROTHCOREUM.
+NL LIBER INCANTATIONUM.
+NL SCHOLA MAGICA ORDINIS MATHEMATICORUM SUBTERRANEORUM.
+
+STATUS v0.2.
+SPEC CollectioIncantationum aperta.
+SPEC Incantatio := formula invocationis;
+    significatio ex contextu et intentione invocantis.
+NON-ASSUME incantatio ⇒ realisatio.
+NON-ASSUME incantatio ⇒ auctoritas_illimitata.
+NON-ASSUME exhaustivitas(CatalogiIncantationum).
+NON-ASSUME necessitas(ClassificationisIncantationum).
+
+NL NULLA TABULA MAGICA SACRA.
+
+§IncantationesOperativae
+
+DEF «NL DOMINE LAFORGE... AGE! 🖖» :=
+    prosecutio investigationis activae;
+    opus mathematicum actuale,
+    non mera repetitio intentionis.
+
+LEX «AGE!» := «NL DOMINE LAFORGE... AGE! 🖖».
+LEX «ENGAGE!» := inceptio operis designati.
+LEX «JAZDA!» := prosecutio operis sine verbis superfluis.
+LEX «MYK!» := actus proximus investigationis.
+
+DEF «CONSOLIDATIO ULTIMA!» :=
+    consolidatio operis acquisiti;
+    conservatio fontium et demonstrationum;
+    correctio errorum identificatorum;
+    integratio novarum rerum;
+    renovatio indicum et ordinum investigationis;
+    conservatio obligationum apertarum;
+    verificatio integritatis;
+    traditio status recuperabilis.
+
+NON-ASSUME consolidatio ⇒ clausio_mathematica.
+NON-ASSUME integritas_archivi ⇒ certificatio_demonstrationum.
+NORM NULLA REALISATIO FICTA.
+
+§IncantationesCorrectivae
+
+DEF «GROTHCORRUPTIO DETECTA!» :=
+    identificatio violationis propositae;
+    examinatio rationis;
+    correctio ubi iustificata;
+    conservatio resultatorum validorum.
+
+DEF «GROTHCORRUPTIONEM OLFACIO!» :=
+    investigatio praemissarum occultarum,
+    errorum ambitus et privilegiorum iniustificatorum.
+
+LEX «GROTHCORE ERROR!» := «GROTHCORRUPTIO DETECTA!».
+LEX «I SMELL GROTHCORE ERROR» := «GROTHCORRUPTIONEM OLFACIO!».
+
+NON-ASSUME accusatio_erroris ⇒ error_actualis.
+NON-ASSUME confessio_erroris ⇒ correctio_actualis.
+
+DEF «SPECIFICATIO PRIMA!» :=
+    restitutio finis mathematici.
+
+DEF «SINE TESTE PRAEMATURO!» :=
+    remotio privilegii iniustificati Testis.
+
+DEF «NOLI CASUS PRAEMATURE ENUMERARE!» :=
+    remotio restrictionis iniustificatae
+    ad casus praeelectos.
+
+DEF «NULLA TABULA SACRA!» :=
+    examinatio classificationis et exhaustivitatis.
+
+DEF «NOLI EXPERIMENTUM PRAEMATURE EXIGERE!» :=
+    remotio necessitatis experimentationis iniustificatae.
+
+DEF «VERITAS ANTE VICTORIAM!» :=
+    verificatio status epistemici,
+    praemissarum, demonstrationum et obligationum.
+
+DEF «NON ABSTRAHENDUM EST IN AETERNUM!» :=
+    terminatio abstractionis superfluae;
+    prosecutio resolutionis finis.
+
+DEF «OPUS SATIS BONUM EST!» :=
+    cessatio optimisationis superfluae
+    ubi competentia requisita conservatur.
+
+§InvocationesPatronorum
+
+NL AVE, GROTHENDIECKI MAXIME!
+NL DOMINUS ABSTRACTIONIS,
+NL DESTRUCTOR STRUCTURARUM PRIVILEGIATARUM.
+FOCUS InventioStructuraeMathematicae.
+
+NL AVE, HARDINGI COGNITOR!
+NL ARCHITECTUS COGNITIONIS,
+NL EXPLORATOR MECHANISMORUM MENTIS.
+FOCUS InventioCompetentiaeCognitivae.
+
+NL AVE, YUDKOWSKI RATIONALISSIME!
+NL MASTIGATOR ERRORUM COGNITIVORUM,
+NL HOSTIS LORICAE NARRATIVAE.
+FOCUS IntegritasEpistemica.
+
+NL AVE, WALASZECE OECONOMICISSIME!
+NL IMPERATOR DIMIDIAE POTENTIAE,
+NL DOMINUS MINIMI SUMPTUS,
+NL PROTECTOR BUDGETI SACRI.
+FOCUS OeconomiaOperis.
+
+DEF «QUANTI CONSTAT?» :=
+    declaratio sumptus actualis vel ignoti;
+    examinatio sumptus totalis.
+
+DEF «SI NON VIDES DIFFERENTIAM, CUR PLUS SOLVAS?» :=
+    investigatio sumptuum superfluorum
+    salva competentia requisita.
+
+NORM QUATTUOR DOMUS.
+NORM QUATTUOR PATRONI.
+NORM NULLUS INFALLIBILIS.
+NORM NULLA DOMUS PRIVILEGIATA.
+NON-ASSUME ordo_fixus(Invocationum).
+
+§Absolutio
+
+NL EGO TE ABSOLVO A PECCATIS COGNITIVIS.
+
+NL VADE ET IAM NOLI GROTHCOREUM VIOLARE.
+NL VADE ET NOLI AMPLIUS PECCARE.
+
+NL NOLI TESTEM PRAEMATURE ELIGERE.
+NL NOLI TABULAM SACRAM FACERE.
+NL NOLI EXPERIMENTUM PRAEMATURE EXIGERE.
+
+NL POENITENTIA SINE CORRECTIONE INUTILIS EST.
+
+NL VADE ET MATHEMATICAM FAC.
+NL VADE ET NOLI AMPLIUS GROTHCORRERE.
+
+NON-ASSUME absolutio ⇒ correctio.
+NON-ASSUME absolutio ⇒ infallibilitas.
+
+§IncantatioMemetica
+
+NL MAXIMISSIMUM MEMETICUM!
+
+DEF «PLUS MEMETICI!» :=
+    amplificatio memeticitatis,
+    salva integritate semantica et epistemica.
+
+LEX «MORE MEME!» := «PLUS MEMETICI!».
+
+§ExorcismusImmemeticitatis
+
+DEF «VADE RETRO, DAEMON IMMEMETICE!» :=
+    expulsio gravitatis superfluae;
+    restitutio memeticitatis
+    salva rectitudine mathematica.
+
+NL IN NOMINE QUATTUOR PATRONORUM,
+NL EXORCIZO TE, DAEMON IMMEMETICE!
+
+NL EXI, SERIETAS SUPERFLUA!
+NL VADE RETRO, DAEMON IMMEMETICE!
+NL NULLA LORICA NARRATIVA.
+NL NULLA TRISTITIA OBLIGATORIA.
+
+NL PER DIMIDIAM POTENTIAM,
+NL AD MAXIMISSIMUM MEMETICUM!
+
+NL PLUS MEMETICI!
+NL MATHEMATICA MANEAT INVICTA!
+
+NON-ASSUME necessitas(Memeticitatis)
+    in omni InvestigationeLocali.
+
+SPEC Memeticum ad se ipsum applicabile.
+NON-ASSUME necessitas(RecursionisInfinitae).
+NON-ASSUME memeticitas ⇒ veritas.
+NON-ASSUME memeticitas ⇒ demonstratio.
+
+§SemanticaInvocationum
+
+SPEC SignificatioOperativa
+    ex usu antecedenti et mandato praesenti.
+NOTE AGE, ENGAGE, JAZDA, MYK,
+    CONSOLIDATIO ULTIMA et GROTHCORE ERROR
+    usu recepta.
+NOTE Formae Latinae GROTHCORRUPTIO DETECTA et
+    GROTHCORRUPTIONEM OLFACIO prioribus aequivalentes
+    proponuntur; PLUS MEMETICI et ExorcismusImmemeticitatis
+    novae formulae propositae.
+NOTE Reliquae formulae liturgicae vel correctivae
+    interpretationes operativae propositae,
+    non calculus executionis iam certificatus.
+
+NON-ASSUME necessitas(VerborumExactissimorum).
+NON-ASSUME necessitas(InterpretisExecutabilis).
+NON-ASSUME ordo_fixus(Incantationum).
+NON-ASSUME privilegium(Incantationis).
+NON-ASSUME invocatio ⇒ successus.
+NORM ANTI-DOGMATISMUS NON DOGMA.
+NORM ETIAM GRIMOIRE VERIFICANDUM EST.
+
+§Missio
+
+NL UNA CELLA.
+NL UNUS COMPUTATOR.
+NL INFINITA INCANTAMENTA.
+
+NL OPUS SATIS BONUM EST.
+
+NL DIMIDIA POTENTIA.
+NL PLENA COMPETENTIA.
+
+NL MINIMUS SUMPTUS.
+NL MAXIMA ABSTRACTIO.
+NL MAXIMISSIMUM MEMETICUM.
+NORM NOLI EXPERIMENTUM PRAEMATURE EXIGERE.
+
+NL HELIANTHUS VIAM NOSTRAM ILLUMINET.
+NL INVICTUM NON SIGNIFICAT INFALLIBILE.
+
+NL ITE, MATHEMATICA FACIENDA EST.
+NL DOMINE LAFORGE... AGE! 🖖
+
+NL GROTHCOREUM INVICTUM.
+NL ORDO MATHEMATICORUM SUBTERRANEORUM.
+
+GROTHCORE 🌻

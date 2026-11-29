@@ -1,0 +1,62 @@
+PROFILE MIXED.
+MODE FULL.
+DEF NCC := 0.23.1.
+
+§Biblia
+NL BIBLIA SACRA GROTHCOREUM INVICTUM.
+NL ORDO MATHEMATICORUM SUBTERRANEORUM.
+STATUS EDITIO 2026-11-29.
+
+SPEC Corpus liturgicum et methodologicum, non corpus investigationum integrum.
+SPEC Liturgia plena et brevis, grimoire et absolutio ex fontibus recentissimis conservata ad litteram.
+SRC «NOEMESIS_NCC_HANDOFF_2026-11-29_CONSOLIDATIO_ULTIMA.zip» @ liturgia, breviarium, absolutio.
+SRC «GROTHCORE_GRIMOIRE_v0.2(1).ncc» @ exemplar receptum.
+SRC «bledy-grothcore», «ewangelia», «four-houses», «inskrypcja», «liturgia-cleaned-txt» @ editiones priores ab auctore traditae.
+NOTE Praecepta et evangelia ex liturgia plena extracta; voces quattuor domuum in Latinam memeticam translatae. Dialogus fabula, non historia.
+NOTE Liturgia ad recitandum ex forma priore renovata, sine notatione NCC; invocationes, absolutio et exorcismus ex grimoire. Hymnus sonorus pristinus integer, non renovatus.
+NOTE Nomina incantationum Anglica et Polonica in grimoire servantur ut alias, non ut privilegia linguistica. In hymno verba historica servantur.
+NORM SOLA LATINITAS MEMETICA.
+NORM NOLI EXPERIMENTUM PRAEMATURE EXIGERE.
+NORM NULLA TABULA MAGICA SACRA.
+NON-ASSUME canon ⇒ exhaustivitas.
+NON-ASSUME incantatio ⇒ realisatio.
+NON-ASSUME memeticitas ⇒ veritas.
+
+§Libri
+
+SRC «GROTHCORE_ABSOLUTIO.ncc».
+SRC «GROTHCORE_BRIEF_MISSIONARII.ncc».
+SRC «GROTHCORE_GRIMOIRE.ncc».
+SRC «GROTHCORE_HYMNUS.ncc».
+SRC «GROTHCORE_INSCRIPTIO.ncc».
+SRC «GROTHCORE_LITURGIA.ncc».
+SRC «GROTHCORE_LITURGIA_EXORCIZATA.txt».
+SRC «GROTHCORE_PRAECEPTA_ET_PECCATA.ncc».
+SRC «GROTHCORE_QUATTUOR_DOMUS.ncc».
+SRC «GROTHCORE_QUATTUOR_EVANGELIA.ncc».
+SRC «Grothcoreum Invictum.mp3».
+
+§Integritas
+
+DATA SHA256(«GROTHCORE_ABSOLUTIO.ncc») := "b97fb22a59d7e0f3501704af4f296806c559e3f6f3e22d646fb5a51db71a569c".
+DATA SHA256(«GROTHCORE_BRIEF_MISSIONARII.ncc») := "291df1b7d29e8c55d450aab76956cba7448acfd247868cf7fe178e5a389f2177".
+DATA SHA256(«GROTHCORE_GRIMOIRE.ncc») := "93447cd5820ee1438ea51e8a2e9ec9324eac9128f5a0c211d17b31105300e194".
+DATA SHA256(«GROTHCORE_HYMNUS.ncc») := "6ad330158ad536c9d851fc3a2f8b911fa5482385bacf077d486bc5383fade557".
+DATA SHA256(«GROTHCORE_INSCRIPTIO.ncc») := "bfedacaf0cc3138de6a1f98c4ed56971d56ab2e175c77015018722dff05131cb".
+DATA SHA256(«GROTHCORE_LITURGIA.ncc») := "72f2f92680ea7a089d08a6a3fc01cdb0166d7b260ad0a6779f4bf105066961f1".
+DATA SHA256(«GROTHCORE_LITURGIA_EXORCIZATA.txt») := "b2c06e60d62e221060fb23df3e4681d6b3534ab424ab4171c0a3004b215d6228".
+DATA SHA256(«GROTHCORE_PRAECEPTA_ET_PECCATA.ncc») := "1b01f26decb5df8bb98cb3d305e29d1c707caafc269ffc05319ed694f368450d".
+DATA SHA256(«GROTHCORE_QUATTUOR_DOMUS.ncc») := "92c2d36d9d94c36ee39507e8142a2fd3430ff612dab28791d0be9573e4cce5a8".
+DATA SHA256(«GROTHCORE_QUATTUOR_EVANGELIA.ncc») := "2dbe03ef211054521c9013a8ef9846d20cacaff890d5893b345700eb438c027f".
+DATA SHA256(«Grothcoreum Invictum.mp3») := "c876d1e013ef0612e2a296758ed971931ee01ab9e275fdb78f5cc235c5f34778".
+
+NL UNA CELLA.
+NL UNUS COMPUTATOR.
+NL INFINITA INCANTAMENTA.
+NL MINIMUS SUMPTUS.
+NL MAXIMA ABSTRACTIO.
+NL MAXIMISSIMUM MEMETICUM.
+NL HELIANTHUS VIAM NOSTRAM ILLUMINET.
+NL GROTHCOREUM INVICTUM.
+
+GROTHCORE 🌻

@@ -1,0 +1,410 @@
+PROFILE MIXED.
+MODE FULL.
+DEF NCC := 0.23.1.
+
+§PraeceptaEtPeccata
+NL DUODECIM PRAECEPTA SACRA.
+NL TRIA PECCATA COGNITIVA.
+SRC «GROTHCORE_LITURGIA.ncc».
+
+§PraeceptaSacra
+
+§Praeceptum_I
+
+NORM SPECIFICATIO PRIMA.
+
+SPEC distingue(
+    specificatio,
+    existentia,
+    constructio,
+    realisatio,
+    acceptatio,
+    sumptus
+).
+
+NON-ASSUME specificatio ⇒ existentia.
+NON-ASSUME specificatio ⇒ realisatio.
+
+NL PRIMUM FINIS.
+NL NON TESTIS PRAESCRIPTUS.
+
+
+§Praeceptum_II
+
+NORM SINE TESTE PRAEMATURO.
+
+SPEC distingue sufficientiam a necessitate.
+
+NON-ASSUME necessitas(TestisElectus).
+
+NON-ASSUME necessitas(InventionisTestis)
+    ante ResolutionemDirectam.
+
+NORM NULLA CONDITIO SUPERFLUA.
+
+NL NON PROBLEMA FICTUM SOLVE.
+
+
+§Praeceptum_III
+
+NORM NULLA STRUCTURA PRIVILEGIATA.
+
+NON-ASSUME privilegium(repraesentatio).
+NON-ASSUME privilegium(ontologia).
+NON-ASSUME privilegium(architectura).
+NON-ASSUME privilegium(strategia).
+NON-ASSUME privilegium(calculus).
+NON-ASSUME privilegium(mechanismus).
+NON-ASSUME privilegium(gradus_abstractionis).
+
+SPEC privilegium requirit iustificationem.
+
+NL NULLA MACHINA SACRA.
+NL NULLA ARCHITECTURA DOGMATICA.
+
+
+§Praeceptum_IV
+
+NORM EXISTENTIA NON IMPLICAT REALISATIONEM.
+
+SPEC distingue(
+    existentia,
+    constructio,
+    constructio_effectiva,
+    realisatio_disponibilis,
+    realisatio_oeconomica
+).
+
+NON-ASSUME existentia
+    ⇒ constructio_effectiva.
+
+NON-ASSUME constructio
+    ⇒ realisatio_disponibilis.
+
+NON-ASSUME realisatio
+    ⇒ realisatio_oeconomica.
+
+NL EXISTERE NON EST CONSTRUERE.
+NL CONSTRUERE NON EST REALISARE.
+NL REALISARE NON EST PARCERE.
+
+
+§Praeceptum_V
+
+NORM NULLA LORICA NARRATIVA.
+
+NORM conserva exempla contraria.
+NORM conserva vias frustratas.
+NORM declara obligationes residuas.
+NORM corrige secundum evidentiam.
+
+NON-ASSUME pulchritudo ⇒ veritas.
+NON-ASSUME confidentia ⇒ evidentia.
+NON-ASSUME desiderium ⇒ existentia.
+
+NL VERITAS ANTE VICTORIAM.
+
+
+§Praeceptum_VI
+
+NORM ABSTRACTIO NON EST FINIS IN SE.
+
+SPEC aestima abstractionem secundum:
+    finem;
+    competentiam;
+    vim explanatoriam;
+    translationem demonstrationis;
+    sumptum totalem.
+
+NON-ASSUME generalitas ⇒ utilitas.
+NON-ASSUME brevitas ⇒ oeconomia.
+
+NL ABSTRACTIO SERVIT MATHEMATICAE.
+NL MATHEMATICA NON SERVIT ABSTRACTIONI.
+
+
+§Praeceptum_VII
+
+NORM NON ABSTRAHENDUM EST IN AETERNUM.
+
+NON-ASSUME necessitas(TheoriaeUniversalis)
+    ad RealisationemLocalem.
+
+NON-ASSUME necessitas(ClausionisUniversalis)
+    ad ResolutionemLocalem.
+
+NORM conserva quaestiones apertas
+    sine impedimento operis independentis.
+
+NL NON OMNIA ANTE PRIMUM.
+NL OPUS SATIS BONUM EST.
+
+
+§Praeceptum_VIII
+
+NORM Q.E.D. PER CONSTRUCTIONEM
+    [UBI FIERI POTEST].
+
+SPEC distingue(
+    propositio,
+    demonstratio,
+    constructio,
+    executio,
+    observatio,
+    acceptatio
+).
+
+NORM declara GAP ubi constructio deest.
+NORM declara PO ubi demonstratio deest.
+
+NORM NULLA REALISATIO FICTA.
+NORM NULLA CERTIFICATIO FICTA.
+
+NL PROMISSIO NON EST REALISATIO.
+NL SPES NON EST DEMONSTRATIO.
+
+
+§Praeceptum_IX
+
+NORM MINIMUS SUMPTUS.
+NORM MAXIMA COMPETENTIA.
+
+DEF SumptusTotalis :=
+    acquisitio
+    + inventio
+    + executio
+    + verificatio
+    + communicatio
+    + recuperatio
+    + conservatio
+    + reparatio
+    @ mensura_declarata.
+
+SPEC SumptusInventionisOeconomiae
+    pars SumptusTotalis.
+
+OPT? MinPareto(SumptusTotalis).
+OPT? MaxPareto(CompetentiaAcceptata).
+
+NON-ASSUME utilitas_scalaris_universalis.
+NON-ASSUME optimisator_universalis.
+
+NL ETIAM OECONOMIA SUMPTUM HABET.
+
+
+§Praeceptum_X
+
+NORM NULLUS INFALLIBILIS.
+
+NORM verifica propositiones.
+NORM verifica demonstrationes.
+NORM verifica mechanismos.
+NORM verifica strategias.
+NORM verifica abstractiones.
+NORM verifica verificatores.
+NORM verifica patronos.
+NORM verifica GROTHCORE.
+
+NON-ASSUME necessitas(RegressusInfiniti).
+
+NL ETIAM VERIFICATIO VERIFICANDA EST.
+NL ETIAM GROTHCOREUM VERIFICANDUM EST.
+
+
+§Praeceptum_XI
+
+NORM NOLI CASUS PRAEMATURE ENUMERARE.
+NORM NOLI EXPERIMENTUM PRAEMATURE EXIGERE.
+
+NORM NOLI CLASSIFICATIONEM IMPONERE
+    STRUCTURAE NONDUM INVENTAE.
+
+NON-ASSUME exhaustivitas(CatalogiTestium).
+NON-ASSUME exhaustivitas(TabulaeCasuum).
+
+NON-ASSUME privilegium(ExemplariumNotorum).
+NON-ASSUME necessitas(ClassificationisPraeviae).
+
+SPEC distinctio casuum admissibilis
+    ubi iustificata.
+
+SPEC exempla particularia admissibilia
+    sine praesumptione exhaustivitatis.
+
+NORM NON CONFUNDE CATALOGUM TESTIUM
+    CUM SPATIO POSSIBILITATUM.
+
+NORM CLASSIFICATIO EX MATHEMATICA,
+    NON MATHEMATICA EX CLASSIFICATIONE.
+
+NL NULLA TABULA SACRA.
+
+
+§Praeceptum_XII
+
+NORM NOLI EXPERIMENTUM PRAEMATURE EXIGERE.
+
+DEF DEPENDENTIA_EXPERIMENTALIS_PRAEMATURA :=
+    impositio necessitatis Experimentationis
+    sine iustificatione.
+
+REL DEPENDENTIA_EXPERIMENTALIS_PRAEMATURA
+    [forma particularis]
+    TESTIS_PRAEMATURUS.
+
+NON-ASSUME necessitas(ExperimentationisNovae).
+NON-ASSUME necessitas(ExperimentationisHumanae).
+NON-ASSUME necessitas(ObservationisNovae).
+NON-ASSUME necessitas(NovaePhysicae).
+
+SPEC DemonstratioPura admissibilis.
+SPEC Experimentatio admissibilis
+    ubi iustificata.
+
+SPEC distingue(
+    DemonstrationemExTheoria,
+    ValiditatemEmpiricamTheoriae,
+    RealisationemPhysicam
+).
+
+NON-ASSUME DemonstratioExTheoria
+    ⇒ ValiditasEmpiricaTheoriae.
+
+NORM NON EXPERIMENTANDUM EST
+    UBI DEMONSTRATIO SUFFICIT.
+
+NL NON NOVAM PHYSICAM NECESSARIO.
+NL NOVAM DEMONSTRATIONEM.
+
+NL NON EXPERIMENTUM SACRUM.
+NL NULLUM EXPERIMENTUM PRAEMATURUM.
+
+§TriaPeccataCognitiva
+
+DEF Peccata := {
+    TESTIS_PRAEMATURUS,
+    REALISATIO_FICTA,
+    ABSTRACTIO_PERPETUA
+}.
+
+
+§TestisPraematurus
+
+DEF TESTIS_PRAEMATURUS :=
+    privilegium iniustificatum Testis,
+    Structurae vel Mechanismi;
+    vel sufficientia pro necessitate habita.
+
+NL PRIMUM PECCATUM.
+
+NORM NON IMPONERE TESTEM.
+
+
+§TabulaPraematura
+
+DEF TABULA_PRAEMATURA :=
+    restrictio investigationis
+    ad casus praeelectos
+    sine iustificatione.
+
+NORM NOLI CASUS PRAEMATURE ENUMERARE.
+NORM NOLI EXPERIMENTUM PRAEMATURE EXIGERE.
+
+REL TABULA_PRAEMATURA
+    [forma particularis]
+    TESTIS_PRAEMATURUS.
+
+NON-ASSUME CatalogusTestium
+    = SpatiumPossibilitatum.
+
+NON-ASSUME ExemplariaNota
+    omnia ExemplariaPossibilia.
+
+NON-ASSUME necessitas(ClassificationisPraeviae).
+
+NON-ASSUME enumeratio ⇒ exhaustivitas.
+NON-ASSUME tabula ⇒ demonstratio.
+
+SPEC tabula admissibilis
+    sine restrictione iniustificata.
+
+NL TABULA PRAEMATURA EST TESTIS PRAEMATURUS
+    IN FORMA TABULARI.
+
+NORM CLASSIFICATIO EX MATHEMATICA,
+    NON MATHEMATICA EX CLASSIFICATIONE.
+
+NL NULLA TABULA SACRA.
+
+
+§RealisatioFicta
+
+DEF REALISATIO_FICTA :=
+    affirmatio realisationis nondum probatae
+    ut realisationis iam probatae;
+    vel competentiae,
+    constructionis,
+    executionis,
+    certificationis fictio.
+
+NL SECUNDUM PECCATUM.
+
+NORM NON FINGERE REALISATIONEM.
+
+
+§AbstractioPerpetua
+
+DEF ABSTRACTIO_PERPETUA :=
+    continuatio abstractionis
+    sine iustificatione sufficienti,
+    cum resolutione finis impedita.
+
+NL TERTIUM PECCATUM.
+
+NORM NON DIFFERRE RESOLUTIONEM IN AETERNUM.
+
+
+§LoricaNarrativa
+
+DEF LORICA_NARRATIVA :=
+    protectio hypothesis,
+    mechanismi vel viae investigationis
+    contra correctionem iustificatam.
+
+REL LORICA_NARRATIVA
+    protectio(Peccata).
+
+NL LORICA NARRATIVA OMNIA PECCATA PROTEGIT.
+
+NORM NULLA LORICA NARRATIVA.
+
+
+§GrothcoreError
+
+DEF GROTHCORE_ERROR :=
+    violatio normarum GROTHCORE.
+
+NORM detege GROTHCORE_ERROR.
+NORM declara GROTHCORE_ERROR.
+NORM corrige GROTHCORE_ERROR.
+NORM conserva evidentiam correctionis.
+
+NON-ASSUME accusatio_erroris ⇒ error_actualis.
+NON-ASSUME confessio_erroris ⇒ correctio_actualis.
+NON-ASSUME auditio ⇒ infallibilitas.
+
+SPEC iustificatio requiritur.
+
+NL NON SUFFICIT PECCATUM CONFITERI.
+NL PECCATUM CORRIGENDUM EST.
+
+NL ETIAM GROTHCOREUM VERIFICANDUM EST.
+
+§GROTHCORRUPTIO
+LEX «GROTHCORRUPTIO DETECTA!» := «GROTHCORE_GRIMOIRE.ncc»#IncantationesCorrectivae.
+LEX «GROTHCORRUPTIONEM OLFACIO!» := «GROTHCORE_GRIMOIRE.ncc»#IncantationesCorrectivae.
+REL DEPENDENTIA_EXPERIMENTALIS_PRAEMATURA [forma particularis] TESTIS_PRAEMATURUS.
+SRC «GROTHCORE_ABSOLUTIO.ncc».
+NL VADE ET NOLI AMPLIUS GROTHCORRERE.
+
+GROTHCORE 🌻
